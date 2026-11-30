@@ -14,7 +14,11 @@ Release/
 .vs/
 *.suo
 *.user
+*.sln
+*.vcxproj
+*.vcxproj.*
 *.vcxproj.user
+
 
 # IDE
 .vscode/
